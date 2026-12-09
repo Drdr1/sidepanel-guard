@@ -1,0 +1,22 @@
+/* Sized in rem so the panel follows the reader's own text-size setting; one column so it works at 320px wide. */
+:root { --ink: #1c1a17; --paper: #fdf6e7; --line: #cfc4ad; --focus: #0b57d0; --bad: #9b1c1c; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.5 system-ui, sans-serif; }
+main { padding: 1rem; max-width: 34rem; }
+h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 0.5rem; }
+h2 { font-size: 1.2rem; margin: 0 0 0.75rem; }
+.lede { margin: 0 0 1.25rem; }
+.empty { border: 2px dashed var(--line); padding: 0.9rem; }
+.sites { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.sites li { border: 2px solid var(--line); border-radius: 8px; padding: 0.8rem; margin-bottom: 0.6rem; background: #fff; }
+.head a { font-weight: 700; font-size: 1.15rem; color: var(--ink); overflow-wrap: anywhere; }
+.addr { display: block; color: #4d463a; overflow-wrap: anywhere; }
+.row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+.steps { margin: 0.7rem 0 0; white-space: pre-wrap; }
+form { border-top: 2px solid var(--line); padding-top: 1.1rem; display: grid; gap: 0.8rem; }
+label { display: grid; gap: 0.25rem; font-weight: 600; }
+input, textarea { font: inherit; font-weight: 400; padding: 0.6rem; border: 2px solid var(--ink); border-radius: 6px; width: 100%; background: #fff; color: var(--ink); }
+button { font: inherit; font-weight: 600; min-height: 2.75rem; padding: 0.5rem 0.9rem; border: 2px solid var(--ink); border-radius: 8px; background: #fff; color: var(--ink); cursor: pointer; }
+button.primary { background: var(--ink); color: #fff; }
+:focus-visible { outline: 4px solid var(--focus); outline-offset: 2px; }
+.error { color: var(--bad); font-weight: 600; margin: 0; }
